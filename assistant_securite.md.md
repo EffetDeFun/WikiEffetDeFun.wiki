@@ -12,7 +12,7 @@ Les Assistants Sécurité (AS) sont des bénévoles formés et désignés au sei
 
 ## Liste des Assistants Sécurité dans le club
 
-| Nom                | Prénom              |
-|--------------------|---------------------|
-| Lucien             | Amigues             |
-| Annabelle          | Ledain              |
+| Prénom             | Nom                 | Email                 | Téléphone         |
+|--------------------|---------------------|-----------------------|-------------------|
+| Lucien             | Amigues             |                       |                   |
+| Annabelle          | Ledain              |                       |                   |
