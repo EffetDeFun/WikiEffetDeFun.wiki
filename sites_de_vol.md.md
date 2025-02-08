@@ -1,4 +1,4 @@
-# 🌍 Sites de vol
+# Sites de vol
 
 Retrouvez ici les différents sites de vol du club :
 
