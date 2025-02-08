@@ -17,6 +17,7 @@ Explorez les différentes pages pour en savoir plus !
 
 - [Présentation du club](presentation_club.md)
 - [Bureau et Comité Directeur](bureau_cd.md) 
+- [Assistants Sécurité](assistant_securite.md) 
 - [Informations pour les nouveaux adhérents](nouveaux_adherents.md)
 - [Liste des membres](membres.md)
 - [Sites de vol](sites_de_vol.md)
