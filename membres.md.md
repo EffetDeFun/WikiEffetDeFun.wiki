@@ -2,11 +2,11 @@
 
 Voici la liste des membres du **Club Effet de Fun**. Si vous avez besoin de contacter un membre, vous trouverez ses coordonnées ci-dessous.
 
-| Nom         | Prénom     | Email                 | Téléphone     | Rôle                      |
-|-------------|------------|-----------------------|---------------|---------------------------|
-| Dupont      | Jean       | jean@effetdefun.com    | 0123456789    | Président                 |
-| Martin      | Claire     | claire@effetdefun.com  | 0987654321    | Trésorier                 |
-| Dubois      | Pierre     | pierre@effetdefun.com  | 0123567890    | Membre                     |
+| Nom         | Prénom     | Email                         | Téléphone     | Rôle                      |
+|-------------|------------|-------------------------------|---------------|---------------------------|
+| Favrais     | Philippe   | philippe.favrais@gmail.com    | 0637741706    | Secrétaire                |
+| Martin      | Claire     | claire@effetdefun.com         | 0987654321    | Membre                    |
+| Dubois      | Pierre     | pierre@effetdefun.com         | 0123567890    | Membre                    |
 
 ---
 
