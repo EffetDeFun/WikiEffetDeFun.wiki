@@ -14,5 +14,5 @@ Les Assistants Sécurité (AS) sont des bénévoles formés et désignés au sei
 
 | Prénom             | Nom                 | Email                 | Téléphone         |
 |--------------------|---------------------|-----------------------|-------------------|
-| Lucien             | Amigues             |                       |                   |
 | Annabelle          | Ledain              |                       |                   |
+| Lucien             | Amigues             |                       |                   |
