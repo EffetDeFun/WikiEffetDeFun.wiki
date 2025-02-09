@@ -12,3 +12,10 @@
 - [Carte SpotAir](https://www.spotair.mobi/)
 - [Carte des PiouPious](https://pioupiou.fr/fr/map)
 - [Balise et webcam du Pic du Midi](http://www.bagn.obs-mip.fr/webcamV2)
+
+# Support de formation : 
+- [Lien Youtube](https://www.youtube.com/watch?v=stz9E4WQqqE)
+
+- [Lien Youtube Cours Théorique Parapente. L'émagramme](https://www.youtube.com/watch?v=UxoIFI6GvV4)
+
+- [Lien Youtube Théorie Parapente - Les Fronts et Nuages associés](https://www.youtube.com/watch?v=UxoIFI6GvV4) 
