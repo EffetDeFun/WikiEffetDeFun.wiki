@@ -18,4 +18,4 @@ Le **Club de Parapente Effet de Fun** est un club dynamique dédié aux passionn
 - Projets d'aménagement des sites de vol
 
 ## Comment nous rejoindre ?
-- Adhérer au club : ....
+- Adhérer au club : [effetdefun09@gmail.com](mailto:effetdefun09@gmail.com )
