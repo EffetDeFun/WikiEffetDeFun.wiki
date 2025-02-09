@@ -1,1 +1,14 @@
-[![Carte SpotAir](https://www.spotair.mobi/path_to_map_screenshot.jpg)](https://www.spotair.mobi/)
+
+# Les sites Météo les plus utilisés :
+- [Meteoblue](https://www.meteoblue.com/)
+- [MeteoCiel](http://www.meteociel.fr/)
+- [Windy](https://www.windy.com/)
+- [Velivole](https://www.velivole.fr/)
+- [Meteo-Parapente](https://meteo-parapente.com/)
+- [MetOffice](https://www.metoffice.gov.uk/weather/maps-and-charts/surface-pressure)
+- [WXCharts](http://wxcharts.com/)
+
+# Les Balises et Webcams :
+- [Carte SpotAir](https://www.spotair.mobi/)
+- [Carte des PiouPious](https://pioupiou.fr/fr/map)
+- [Balise et webcam du Pic du Midi](http://www.bagn.obs-mip.fr/webcamV2)
