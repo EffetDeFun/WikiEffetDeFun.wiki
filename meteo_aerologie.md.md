@@ -9,7 +9,7 @@
 - [WXCharts](http://wxcharts.com/)
 
 # Les Balises et Webcams :
-- [Carte SpotAir](https://www.spotair.mobi/)
+- [Carte SpotAir Balises météo en direct](https://www.spotair.mobi/)
 - [Carte des PiouPious](https://pioupiou.fr/fr/map)
 - [Balise et webcam du Pic du Midi](http://www.bagn.obs-mip.fr/webcamV2)
 
