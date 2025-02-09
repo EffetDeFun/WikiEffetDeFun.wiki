@@ -1,0 +1,1 @@
+[![Carte SpotAir](https://www.spotair.mobi/path_to_map_screenshot.jpg)](https://www.spotair.mobi/)
