@@ -21,3 +21,4 @@ Explorez les différentes pages pour en savoir plus !
 - [Informations pour les nouveaux adhérents](nouveaux_adherents.md)
 - [Liste des membres](membres.md)
 - [Sites de vol](sites_de_vol.md)
+- [Météo et Aérologie](meteo_aerologie.md)
