@@ -1,4 +1,4 @@
-# Bienvenue sur le Wiki du Club de Parapente Effet de Fun
+# Bienvenue sur le Wiki du Club de Parapente "Effet de Fun"
 
 Bienvenue sur le Wiki officiel du **Club de Parapente Effet de Fun** ! Ce Wiki contient toutes les informations nécessaires pour les membres, ainsi que pour les nouveaux adhérents.
 
