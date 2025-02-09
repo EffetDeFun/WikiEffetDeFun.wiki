@@ -14,4 +14,4 @@ Merci d'avoir rejoint le **Club de Parapente Effet de Fun** ! Nous sommes ravis 
 - Avant de partir en vol, assurez-vous de bien connaître les sites de vol et la météo.
 
 ## Contact :
-Si vous avez des questions, n'hésitez pas à contacter notre bureau via [email@effetdefun.com](mailto:email@effetdefun.com).
+Si vous avez des questions, n'hésitez pas à contacter notre bureau via [effetdefun09@gmail.com ](mailto:effetdefun09@gmail.com ).
