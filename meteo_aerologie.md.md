@@ -7,6 +7,7 @@
 - [Meteo-Parapente](https://meteo-parapente.com/)
 - [MetOffice](https://www.metoffice.gov.uk/weather/maps-and-charts/surface-pressure)
 - [WXCharts](http://wxcharts.com/)
+- [Briefing Météo pour le parapente autour de Toulouse](http://samygallego.chez.com/meteo/)
 
 # Les Balises et Webcams :
 - [Carte SpotAir Balises météo en direct](https://www.spotair.mobi/)
