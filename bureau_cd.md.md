@@ -3,14 +3,14 @@
 Le Bureau du **Club Effet de Fun** est composé de membres élus qui assurent le bon fonctionnement du club. Voici les membres actuels du Bureau et leur rôle.
 
 ## Membres du Bureau :
-| Prénom    | Nom       | Email                         | Téléphone | Rôle              |
-|-----------|-----------|-------------------------------|-----------|-------------------|
-| Bernard   | Combes    |                               |           | Président         |
-| Emilie    | Pace      |                               |           | Vice-Présidente   |
-| Philippe  | Favrais   | philippe.favrais@gmail.com    | 0637741706| Secrétaire        |
-| Léna      | Attias    |                               |           | Vice-Secrétaire   |
-| Dominique | Forget    |                               |           | Trésorier         |
-| Vincent   | Combes    |                               |           | Vice-Trésorier    |
+| Prénom    | Nom       | Email                         | Téléphone  | Rôle              |
+|-----------|-----------|-------------------------------|------------|-------------------|
+| Bernard   | Combes    | bernard.combes98@sfr.fr       | 0662057321 | Président         |
+| Emilie    | Pace      | emilie.pace@yahoo.fr          | 0786945262 | Vice-Présidente   |
+| Philippe  | Favrais   | philippe.favrais@gmail.com    | 0637741706 | Secrétaire        |
+| Léna      | Attias    | lenaattias@gmail.com          | 0621035456 | Vice-Secrétaire   |
+| Dominique | Forget    | domift09@outlook.fr           | 0616832708 | Trésorier         |
+| Vincent   | Combes    | vcomb31@sfr.fr                | 0674126460 | Vice-Trésorier    |
 
 ## Fonctionnement du Bureau et du Comité Directeur  
 
